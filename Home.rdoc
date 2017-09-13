@@ -22,6 +22,7 @@ Before the player starts playing the game, individually each player must secretl
 ![](image/test.jpg)
 
 [[https://media.defense.gov/2015/May/05/2001060094/670/394/0/150501-F-UT482-002.JPG]]
+[[https://github.com/AliElmahdi/Battleships.wiki.git/image/test.jpg]]
 
 
 
