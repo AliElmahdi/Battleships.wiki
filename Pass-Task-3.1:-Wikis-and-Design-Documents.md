@@ -1,1 +1,1 @@
-Welcome to Battleships !
+# Welcome to Battleships!
