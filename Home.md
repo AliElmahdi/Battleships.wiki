@@ -18,6 +18,18 @@ Before the player starts playing the game, individually each player must secretl
 ## Game Screen and Flow
 [[wiki/image/test.jpg]]
 ![](wiki/image/test.jpg)
+![](wiki/image/1.jpg)
+![](wiki/image/2.jpg)
+![](wiki/image/3.jpg)
+![](wiki/image/4.jpg)
+![](wiki/image/5.jpg)
+![](wiki/image/6.jpg)
+![](wiki/image/7.jpg)
+![](wiki/image/8.jpg)
+![](wiki/image/9.jpg)
+![](wiki/image/10.jpg)
+![](wiki/image/11.jpg)
+![](wiki/image/12.jpg)
 
 
 
