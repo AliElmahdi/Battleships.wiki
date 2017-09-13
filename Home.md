@@ -18,7 +18,7 @@ Before the player starts playing the game, individually each player must secretl
 ## Game Screen and Flow
 
 ![](https://github.com/AliElmahdi/Battleships.wiki.git/image/1.jpg)
-[[https://github.com/AliElmahdi/Battleships.wiki.git/image/1.jpg]]
+[[https://github.com/AliElmahdi/Battleships.wiki/image/1.jpg]]
 
 
 
