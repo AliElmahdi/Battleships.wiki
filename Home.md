@@ -15,7 +15,22 @@ The game consists of four grids, two per player. Each player arranges their batt
 
 Before the player starts playing the game, individually each player must secretly arrange their battleships on their own primary grid. Each player can decide in which way they can arrange their battleships, whether it is horizontally or vertically. The type of ship may vary from one another. The bigger the ship the more square it occupies. Depending on the rules, the ship number and types may vary.
 
-## Battleship Game Rules!!!
+## Game Screen and Flow
+[[wiki/image/test.jpg]]
+![](wiki/image/test.jpg)
+![](wiki/image/1.jpg)
+![](wiki/image/2.jpg)
+![](wiki/image/3.jpg)
+![](wiki/image/4.jpg)
+![](wiki/image/5.jpg)
+![](wiki/image/6.jpg)
+![](wiki/image/7.jpg)
+![](wiki/image/8.jpg)
+![](wiki/image/9.jpg)
+![](wiki/image/10.jpg)
+![](wiki/image/11.jpg)
+![](wiki/image/12.jpg)
+## Gameplay: Battleship game rules
 ### Game Objective
 
 The object of Battleship is to try and sink all of the other player's before they sink all of your ships. All of the other player's ships are somewhere on his/her board.  You try and hit them by calling out the coordinates of one of the squares on the board.  The other player also tries to hit your ships by calling out coordinates.  Neither you nor the other player can see the other's board so you must try to guess where they are.  Each board in the physical game has two grids:  the lower (horizontal) section for the player's ships and the upper part (vertical during play) for recording the player's guesses.
@@ -36,21 +51,6 @@ When all of the squares that one your ships occupies have been hit, the ship wil
 
 As soon as all of one player's ships have been sunk, the game ends. 
 
-## Game Screen and Flow
-[[wiki/image/test.jpg]]
-![](wiki/image/test.jpg)
-![](wiki/image/1.jpg)
-![](wiki/image/2.jpg)
-![](wiki/image/3.jpg)
-![](wiki/image/4.jpg)
-![](wiki/image/5.jpg)
-![](wiki/image/6.jpg)
-![](wiki/image/7.jpg)
-![](wiki/image/8.jpg)
-![](wiki/image/9.jpg)
-![](wiki/image/10.jpg)
-![](wiki/image/11.jpg)
-![](wiki/image/12.jpg)
 
 
 
