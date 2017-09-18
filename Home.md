@@ -45,7 +45,7 @@ As soon as all of one player's ships have been sunk, the game ends.
 ### Battleship gameplay
 Here the Battleship gameplay screenshots between player A and player B :-
 
-![](wiki/image/12.jpg)
+![](wiki/image/11.jpg)
 
 
 
