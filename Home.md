@@ -49,12 +49,12 @@ Here the Battleship gameplay screenshots between player A and player B :-
 ![](wiki/image/7.jpg)
 ![](wiki/image/8.jpg)
 ![](wiki/image/2.jpg)
+![](wiki/image/9.jpg)
 ![](wiki/image/3.jpg)
 ![](wiki/image/4.jpg)
 ![](wiki/image/10.jpg)
 ![](wiki/image/11.jpg)
 ![](wiki/image/12.jpg)
-![](wiki/image/9.jpg)
 ![](wiki/image/5.jpg)
 
 
