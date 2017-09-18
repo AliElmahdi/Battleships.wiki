@@ -40,7 +40,7 @@ As soon as all of one player's ships have been sunk, the game ends.
 ## Game Screen and Flow
 [[wiki/image/test.jpg]]
 ![](wiki/image/test.jpg)
-
+![](wiki/image/1.jpg)
 ![](wiki/image/2.jpg)
 ![](wiki/image/3.jpg)
 ![](wiki/image/4.jpg)
