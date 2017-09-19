@@ -8,6 +8,8 @@ The object of Battleship is to try and sink all of the other player's before the
 
 Each player places the 5 ships somewhere on their board.  The ships can only be placed vertically or horizontally. Diagonal placement is not allowed. No part of a ship may hang off the edge of the board.  Ships may not overlap each other.  No ships may be placed on another ship. 
 
+
+Here is the basic square map for battleship game.
 [[https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/220px-Battleship_game_board.svg.png]]
 
 Once the guessing begins, the players may not move the ships.
