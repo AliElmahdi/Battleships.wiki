@@ -1,10 +1,12 @@
 ## Sounds
 
-[https://www.pond5.com/sound-effects/1/battleship.html](https://www.pond5.com/sound-effects/1/battleship.html)
+[sounds](https://www.pond5.com/sound-effects/1/battleship.html)
 
 ## Screenshots and images
 
 ### Main Menu
+
+[mainmenu](https://ubistatic19-a.akamaihd.net/ubicomstatic/en-US/global/media/Battleship-ubicom-SS-01-main_menu_259507.jpg)
 
 ### End Screen
 ![](wiki/image/5.jpg)
