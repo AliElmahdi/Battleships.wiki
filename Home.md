@@ -22,7 +22,8 @@ Here the Battleship gameplay screenshots between player A and player B:-
 ## Game Screen and Flow
 
 
-### Into of the game
+### Intro of the game
+Both players now can start taking part of the game
 ![](wiki/image/6.jpg)
 ![](wiki/image/7.jpg)
 ![](wiki/image/8.jpg)
