@@ -24,6 +24,8 @@ Here the Battleship gameplay screenshots between player A and player B:-
 ![](wiki/image/7.jpg)
 ![](wiki/image/8.jpg)
 ![](wiki/image/2.jpg)
+
+## Player attacking and getting attacked
 ![](wiki/image/3.jpg)
 ![](wiki/image/9.jpg)
 ![](wiki/image/4.jpg)
