@@ -23,7 +23,7 @@ Here the Battleship gameplay screenshots between player A and player B:-
 
 
 ### Intro of the game
-Both players now can start taking a part of the game, First things both of the player have to arrange their own battleship and prepare to get start.
+* Both players now can start taking a part of the game, First things both of the player have to arrange their own battleship and prepare to get start.
 ![](wiki/image/6.jpg)
 
 Player A turn 1st to attack the enemy ship, but no hit the targets
