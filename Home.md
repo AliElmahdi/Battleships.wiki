@@ -7,7 +7,7 @@ Game Title: BattleShips
 Team Members: 
 1) Ali Elmahdi
 2) Mohammad Afiq
-3) Wong Huat 
+3) Wong Juin Huat 
 
 ## Overview
 The Battleships game is a classic arcade game, that first started by being a two player board game. In history of games, it's called the paper and pencil game, which dates back to the World War 1. Some gaming producers have introduced the game to the market as a pen and pencil game, then released to the market as a plastic board game by Milton Bradley in 1967.
