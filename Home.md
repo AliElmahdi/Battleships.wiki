@@ -36,6 +36,8 @@ Both players now can start taking part of the game
 ![](wiki/image/10.jpg)
 ![](wiki/image/11.jpg)
 ![](wiki/image/12.jpg)
+
+### Result showing player has lost the game
 ![](wiki/image/5.jpg)
 
 
