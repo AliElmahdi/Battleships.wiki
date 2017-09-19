@@ -15,7 +15,9 @@ Here is the basic square map for battleship game.
 
 Once the guessing begins, the players may not move the ships.
 
-The 5 ships are:  Carrier (occupies 5 spaces), Battleship (4), Cruiser (3), Submarine (3), and Destroyer (2).  
+The 5 ships are:  Carrier (occupies 5 spaces), Battleship (4), Cruiser (3), Submarine (3), and Destroyer (2). 
+
+[[http://3.bp.blogspot.com/_AsW-lOVBuzE/TA5v_uv8eKI/AAAAAAAADQg/Y-PFStp4vxQ/s1600/Battleships.gif]] 
 
 ### Playing the Game
 
