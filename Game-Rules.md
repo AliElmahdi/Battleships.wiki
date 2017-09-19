@@ -10,7 +10,7 @@ Each player places the 5 ships somewhere on their board.  The ships can only be 
 
 
 Here is the basic square map for battleship game.
-[[https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/220px-Battleship_game_board.svg.png]]
+![][https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/220px-Battleship_game_board.svg.png]
 
 Once the guessing begins, the players may not move the ships.
 
