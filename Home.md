@@ -41,8 +41,9 @@ Here the Battleship gameplay screenshots between player A and player B:-
 ![](wiki/image/4.jpg)
 * Player A miss target then Player B turn but sadly player B also miss the target
 ![](wiki/image/10.jpg)
-* Player
+* Several minutes of gameplay Player A hit all the enemy ships
 ![](wiki/image/11.jpg)
+* Player A hit all the enemy ships then wait for end game
 ![](wiki/image/12.jpg)
 
 ### Result showing player has lost the game
