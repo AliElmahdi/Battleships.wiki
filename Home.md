@@ -26,7 +26,7 @@ Here the Battleship gameplay screenshots between player A and player B:-
 Both players now can start taking a part of the game, First things both of the player have to arrange their own battleship and prepare to get start.
 ![](wiki/image/6.jpg)
 
-Player A hit one target 
+Player A turn 1st, but no hit the targets
 ![](wiki/image/7.jpg)
 ![](wiki/image/8.jpg)
 ![](wiki/image/2.jpg)
