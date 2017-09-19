@@ -16,6 +16,9 @@ The game consists of four grids, two per player. Each player arranges their batt
 
 Before the player starts playing the game, individually each player must secretly arrange their battleships on their own primary grid. Each player can decide in which way they can arrange their battleships, whether it is horizontally or vertically. The type of ship may vary from one another. The bigger the ship the more square it occupies. Depending on the rules, the ship number and types may vary.
 
+### Battleship gameplay
+Here the Battleship gameplay screenshots between player A and player B:-
+
 ## Game Screen and Flow
 ![](wiki/image/6.jpg)
 ![](wiki/image/7.jpg)
@@ -30,8 +33,6 @@ Before the player starts playing the game, individually each player must secretl
 ![](wiki/image/5.jpg)
 
 
-### Battleship gameplay
-Here the Battleship gameplay screenshots between player A and player B :-
 
 
 
