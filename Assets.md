@@ -4,4 +4,4 @@
 
 ### End Screen
 
-![](wiki/image/5.jpg)
+![(wiki/image/5.jpg)]
