@@ -25,3 +25,4 @@ When all of the squares that one your ships occupies have been hit, the ship wil
 
 As soon as all of one player's ships have been sunk, the game ends. 
 
+
