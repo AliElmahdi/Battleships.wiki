@@ -14,7 +14,7 @@
 
 ### Setup for Ships
 
-[[http://3.bp.blogspot.com/_AsW-lOVBuzE/TA5v_uv8eKI/AAAAAAAADQg/Y-PFStp4vxQ/s1600/Battleships.gif]] 
+[[http://cdn.makeuseof.com/wp-content/uploads/2010/09/Battleship01.png]] 
 
 ### End Screen
 
