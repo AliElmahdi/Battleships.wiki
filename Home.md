@@ -20,12 +20,15 @@ Before the player starts playing the game, individually each player must secretl
 Here the Battleship gameplay screenshots between player A and player B:-
 
 ## Game Screen and Flow
+
+
+###Introduction of the game
 ![](wiki/image/6.jpg)
 ![](wiki/image/7.jpg)
 ![](wiki/image/8.jpg)
 ![](wiki/image/2.jpg)
 
-## Player attacking and getting attacked
+### Player attacking and getting attacked
 ![](wiki/image/3.jpg)
 ![](wiki/image/9.jpg)
 ![](wiki/image/4.jpg)
