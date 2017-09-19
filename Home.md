@@ -35,9 +35,9 @@ Here the Battleship gameplay screenshots between player A and player B:-
 ![](wiki/image/2.jpg)
 * After that Player B miss the target..Next PLayer A turn
 ![](wiki/image/3.jpg)
-* Player A hit the enemy ship
-![](wiki/image/9.jpg)
 * Player A hit full one of the enemy ship
+![](wiki/image/9.jpg)
+* Player A hit still got turn after hit one ship, player A hit second ships
 ![](wiki/image/4.jpg)
 ![](wiki/image/10.jpg)
 ![](wiki/image/11.jpg)
