@@ -1,5 +1,6 @@
 ***Welcome to the Battleships wiki!***
 [[https://media.defense.gov/2015/May/05/2001060094/670/394/0/150501-F-UT482-002.JPG]]
+[[http://www.filmofilia.com/wp-content/uploads/2012/02/battleship.jpg]]
 
 ## Team 
 Game Title: BattleShips
