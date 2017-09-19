@@ -2,4 +2,3 @@
 
 ### Main Menu
 
-![](WhatsApp Image)
