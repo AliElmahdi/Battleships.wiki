@@ -9,4 +9,6 @@
 [[https://ubistatic19-a.akamaihd.net/ubicomstatic/en-US/global/media/Battleship-ubicom-SS-01-main_menu_259507.jpg]](https://ubistatic19-a.akamaihd.net/ubicomstatic/en-US/global/media/Battleship-ubicom-SS-01-main_menu_259507.jpg)
 
 ### End Screen
-![](wiki/image/5.jpg)
+
+[[http://www.darkstation.com/reviews/battleship]]
+(http://www.darkstation.com/reviews/battleship)
