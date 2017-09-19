@@ -10,5 +10,5 @@
 
 ### End Screen
 
-[[http://www.darkstation.com/reviews/battleship]]
+[[https://static1.squarespace.com/static/56d725b88a65e2c48c079abf/t/57f081153045446e64efd05d/1475382869640/battleship_xboxone_review4-e1472225129628.jpeg?format=1000w]]
 (http://www.darkstation.com/reviews/battleship)
