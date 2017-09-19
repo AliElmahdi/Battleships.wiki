@@ -1,5 +1,3 @@
-## Assets
-
 ## Screenshots and images
 
 ### Main Menu
