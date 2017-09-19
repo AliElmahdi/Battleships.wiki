@@ -10,5 +10,5 @@
 
 ### End Screen
 
-[[https://static1.squarespace.com/static/56d725b88a65e2c48c079abf/t/57f081153045446e64efd05d/1475382869640/battleship_xboxone_review4-e1472225129628.jpeg]]
+[[https://static1.squarespace.com/static/56d725b88a65e2c48c079abf/t/57f081153045446e64efd05d/1475382869640/battleship_xboxone_review4-e1472225129628.jpg]]
 (https://static1.squarespace.com/static/56d725b88a65e2c48c079abf/t/57f081153045446e64efd05d/1475382869640/battleship_xboxone_review4-e1472225129628.jpeg)
